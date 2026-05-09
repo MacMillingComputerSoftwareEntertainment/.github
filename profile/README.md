@@ -5,7 +5,7 @@
   
 # 🌈 MacMilling Computer Software Entertainment Lit. 🌈
 
-### 📍 Straight outta Ruhrpott 🏭⚡ | *Lit Lit Hammer* 🔨✨
+### 🔥 🔥 🔨 | *Lit Lit Hammer* 🔨✨
 
 ---
 
@@ -65,14 +65,14 @@ Become a **DEMIURG**. Create **REALITY**. Write **CODE**. 🌟👁️🔺
 
 ---
 
-## 🏭 Proudly Made in the Ruhrpott 🏭
+We
+Y the computer just made a line break, he was npt intended to do.
 
-Where the steel is hot and the code is **LITTTTT** 🔥🔥🔥
+m.  
 
 ### 💬 Our Motto:
-> *"Lit Lit Hammer, Alter!"* 🔨✨  
-> *~ Ancient Ruhrpott Proverb*
-
+> *"Lit Lit Hammer!"* 🔨✨
+> No Exceptions. 
 ---
 
 ## 📞 Want to Join the Chaos? 
