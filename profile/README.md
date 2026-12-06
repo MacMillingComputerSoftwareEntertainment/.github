@@ -97,3 +97,13 @@ We're always looking for carbon-based life-forms who:
 👁️🔺 *Seeing is believing. Computing is achieving. Hammer is lit.* 🔺👁️
 
 💎 **Est. [REDACTED]** | Ruhrpott, Deutschland 🇩🇪 | **Lit Lit Hammer Forever** 🔨⚡
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling-xscale.png" alt="MacMilling Computer Software Entertainment Technologies Lit." width="96">
+</p>
+
+<p align="center">
+- © 2026 by **_<a href="https://macmilling.com">MacMilling Computer Software Entertainment Technologies Lit</a>._** -
+</p>

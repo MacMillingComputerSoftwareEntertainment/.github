@@ -25,7 +25,7 @@ Danach folgen die kurze Projektbeschreibung (inklusive Projekttitel als Übersch
 <p align="center">
   <img alt="Version" src="https://img.shields.io/badge/version-x.y.z-efd288?style=flat-square&labelColor=0d2223">
   <img alt="Status" src="https://img.shields.io/badge/status-aktiv-e29d33?style=flat-square&labelColor=0d2223">
-  <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/OWNER/REPO/ci.yml?branch=master&style=flat-square&label=CI&labelColor=0d2223">
+  <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/OWNER/REPO/ci.yml?branch=<default-branch>&style=flat-square&label=CI&labelColor=0d2223">
   <img alt="Sprache" src="https://img.shields.io/badge/Sprache-Java_21-194c4d?style=flat-square&labelColor=0d2223">
 </p>
 
@@ -57,12 +57,14 @@ Kurze Beschreibung, worum es in diesem Repository geht.
 - Liegen Logos in diesem Repository bereits an einem anderen Ort (Root oder z. B. `branding/`), bleibt dieser Ort erhalten; die Namenskonvention `logo_<repo>.png` / `logo_<repo>-xscale.png` und die Einbindung der `-xscale`-Datei im Kopf gelten trotzdem.
 - Das Bild wird zentriert. Eine sinnvolle Anzeigebreite liegt typischerweise bei `720` Pixeln bzw. `100%` bei einem breiten Banner.
 - Auf der Organisations-Profilseite (`profile/README.md`) funktionieren relative Bildpfade nicht zuverlässig. Dort eine Absolute URL auf den Standard-Branch verwenden, etwa `https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling_cset-xscale.png`.
+- In der Fußzeile jeder README wird zusätzlich das minimale Organisations-Logo `logo_macmilling-xscale.png` als Miniatur eingebunden, immer über die Absolute URL `https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling-xscale.png` (siehe Abschnitt „Fußzeile“).
 
 ### Label-Tags
 
 - shields.io, zentriert, Stil `style=flat-square&labelColor=0d2223`.
 - Farben an die Organisationspalette anlehnen: Schrift bzw. Badge-Fläche in Creme `#efd288`, Orange `#e29d33`, Koralle `#d46954` oder dunklem Petrol `#194c4d`; der Label-Hintergrund ist immer das dunkle Petrol `#0d2223`.
 - Typische Angaben: Version, Status, CI, Sprache bzw. wesentliche Technologien. Nur Labels verwenden, die für das Repository tatsächlich zutreffen.
+- Beim CI-Badge steht `branch=<default-branch>` als Platzhalter. Dort den Standard-Branch des Repositories einsetzen, zum Beispiel `main` oder `master`.
 
 ### Referenzprojekte
 
@@ -88,4 +90,31 @@ Projektlogos sollen sich dezent in ihren Kontext einfügen und in der Grundkompo
 - **Transparenz:** jede Logo-Datei (Original und `-xscale`) ist RGBA bzw. besitzt einen Alphakanal und einen transparenten Hintergrund, keinen deckenden Weiß- oder Farbhintergrund.
 - **Dateinamen:** `logo_<repo>.png` (Original, volle Größe) und `logo_<repo>-xscale.png` (skalierte Fassung für den Seitenaufbau). Ablage unter `docs/`, oder am bereits vorhandenen Ort, falls Logos dort schon liegen.
 - **Varianten der Organisation:** `profile/docs/logo_macmilling.png` ist das minimale Konzept, `profile/docs/logo_macmilling_cset.png` das volle Organisations-Logo mit Schriftband; die zugehörigen Darstellungsdateien sind `logo_macmilling-xscale.png` und `logo_macmilling_cset-xscale.png`. Projektlogos lehnen sich an diese Grundkomposition an, ersetzen das Organisations-Logo aber nicht.
+- **Fußzeile:** In der Pflicht-Fußzeile jeder README erscheint das minimale Organisations-Logo als Miniatur (`logo_macmilling-xscale.png`, typischerweise `width="96"`), über die Absolute URL auf den Standard-Branch der Organisations-Profilseite. Siehe Abschnitt „Fußzeile“.
 - **Forks:** Ein bestehendes Upstream-Logo darf als Grundlage dienen, darf aber nicht 1:1 übernommen werden. Die Ableitung soll den MacMilling-Kontext erkennen lassen, ohne das Original zu kopieren.
+
+## Fußzeile
+
+Jede README schließt verpflichtend mit dieser Fußzeile ab, in genau dieser Reihenfolge:
+
+1. Eine horizontale Linie `---`
+2. Das alternative (minimale) Organisations-Logo `logo_macmilling-xscale.png`, zentriert und in Miniatur (zum Beispiel `width="96"`). Immer über die Absolute URL `https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling-xscale.png` einbinden, damit das Bild in jedem Repository funktioniert.
+3. Eine zentrierte, volle Copyright-Zeile in genau diesem Format. `[YEAR]` ist ein Platzhalter für das laufende Jahr; der Link führt auf https://macmilling.com:
+
+`- © [YEAR] by **_<a href="https://macmilling.com">MacMilling Computer Software Entertainment Technologies Lit</a>._** -`
+
+Die zentrierten Teile stehen in einem HTML-Container `<p align="center">`.
+
+### Beispiel
+
+```markdown
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling-xscale.png" alt="MacMilling Computer Software Entertainment Technologies Lit." width="96">
+</p>
+
+<p align="center">
+- © [YEAR] by **_<a href="https://macmilling.com">MacMilling Computer Software Entertainment Technologies Lit</a>._** -
+</p>
+```
