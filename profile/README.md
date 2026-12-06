@@ -96,7 +96,7 @@ We're always looking for carbon-based life-forms who:
 
 👁️🔺 *Seeing is believing. Computing is achieving. Hammer is lit.* 🔺👁️
 
-💎 **Est. [REDACTED]** | Ruhrpott, Deutschland 🇩🇪 | **Lit Lit Hammer Forever** 🔨⚡
+💎 **Est. [REDACTED]** | **Lit Lit Hammer Forever** 🔨⚡
 
 ---
 
