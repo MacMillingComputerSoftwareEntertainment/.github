@@ -9,15 +9,16 @@
 
 ---
 
-# 🌈 MacMilling Computer Software Entertainment Lit. 🌈
+# 🌈💻**_MacMilling_ Computer Software Entertainment Technologies Lit.** 🪐🚀
 
-### 🔥 🔥 🔨 | *Lit Lit Hammer* 🔨✨
+### 🔥 🔥 *Lit Lit Hammer* 🔨✨
 
 ---
 
 ## 💻 YO! Do you have a computer??? 🖥️👀
 
-Like... have you **SEEN** one? Do you know what **COLOR** they come in?? 🤔💭
+Do you have ever **SEEN** one (a Computer) or maybe know 🕵️‍♂️someone who heard of someone who 🧩saw or maybe own a 🌚 Computer theirself?! 🤔💭  
+<small>GREAT</small>
 
 If you answered "yes" or "maybe" or "what?" - **CONGRATULATIONS!** 🎉🎊 You're **EXACTLY** the kind of professional we need! 🚀
 
