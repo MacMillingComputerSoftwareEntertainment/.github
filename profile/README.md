@@ -1,8 +1,27 @@
-<img src="https://github.com/MacMillingComputerSoftwareEntertainment/.github/blob/0ed7278da9cc4fdf982616c4f17e369c75f34aea/profile/docs/logo_macmilling.png" /><br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling_cset.png" alt="MacMilling Computer Software Entertainment Technologies Lit." width="720">
+</p>
 
----  
+<p align="center">
+  <img alt="Organisation" src="https://img.shields.io/badge/Organisation-MacMilling-efd288?style=flat-square&labelColor=0d2223">
+  <img alt="Standort" src="https://img.shields.io/badge/Ruhrpott-Deutschland-e29d33?style=flat-square&labelColor=0d2223">
+  <img alt="Motto" src="https://img.shields.io/badge/Lit_Lit_Hammer-d46954?style=flat-square&labelColor=0d2223">
+</p>
 
-  
+<p align="center">
+  <strong>Referenzprojekte:</strong>
+  <a href="https://github.com/MacMillingComputerSoftwareEntertainment/MacMilling_VPS">MacMilling_VPS</a>
+  · <a href="https://github.com/MacMilling/MacMilling_MasterScripts">MacMilling_MasterScripts</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/mmvps-deploy-workflows">mmvps-deploy-workflows</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/mm-llm-gateway">mm-llm-gateway</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/macmilling-diffusion">macmilling-diffusion</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/mm-agentic-vibephoner">mm-agentic-vibephoner</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/acme-saas">acme-saas</a>
+  · <a href="https://github.com/MacMillingComputerSoftwareEntertainment/acme-contracts">acme-contracts</a>
+</p>
+
+---
+
 # 🌈 MacMilling Computer Software Entertainment Lit. 🌈
 
 ### 🔥 🔥 🔨 | *Lit Lit Hammer* 🔨✨
