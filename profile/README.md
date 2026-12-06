@@ -1,8 +1,14 @@
-<img src="https://github.com/MacMillingComputerSoftwareEntertainment/.github/blob/0ed7278da9cc4fdf982616c4f17e369c75f34aea/profile/docs/logo_macmilling.png" /><br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling_cset-xscale.png" alt="MacMilling Computer Software Entertainment Technologies Lit." width="720">
+</p>
 
----  
+<p align="center">
+  <img alt="Organisation" src="https://img.shields.io/badge/Organisation-MacMilling-efd288?style=flat-square&labelColor=0d2223">
+  <img alt="Motto" src="https://img.shields.io/badge/Lit_Lit_Hammer-d46954?style=flat-square&labelColor=0d2223">
+</p>
 
-  
+---
+
 # 🌈 MacMilling Computer Software Entertainment Lit. 🌈
 
 ### 🔥 🔥 🔨 | *Lit Lit Hammer* 🔨✨
@@ -91,3 +97,13 @@ We're always looking for carbon-based life-forms who:
 👁️🔺 *Seeing is believing. Computing is achieving. Hammer is lit.* 🔺👁️
 
 💎 **Est. [REDACTED]** | Ruhrpott, Deutschland 🇩🇪 | **Lit Lit Hammer Forever** 🔨⚡
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MacMillingComputerSoftwareEntertainment/.github/main/profile/docs/logo_macmilling-xscale.png" alt="MacMilling Computer Software Entertainment Technologies Lit." width="96">
+</p>
+
+<p align="center">
+- © 2026 by **_<a href="https://macmilling.com">MacMilling Computer Software Entertainment Technologies Lit</a>._** -
+</p>
